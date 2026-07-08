@@ -35,6 +35,10 @@
    correctly, especially as the list changes. Fixed by adding
    `key={inv.id}`, assuming each invoice has a unique `id` field.
 
+## Part C — RAG Design Answer
+
+See [design-answer.md](./design-answer.md) for the full answer to the RAG chatbot design question.
+
 ## Assumptions
 
 - Assumed each invoice object has a unique `id` field, used for the React
